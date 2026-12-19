@@ -295,3 +295,5 @@ The [u-boot](https://github.com/ophub/u-boot), [kernel](https://github.com/ophub
 ## License
 
 fnnas © OPHUB is licensed under [GPL-2.0](LICENSE)
+
+<!-- fork for S21 rescue image build -->
